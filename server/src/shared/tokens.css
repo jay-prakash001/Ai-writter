@@ -1,0 +1,29 @@
+:root {
+  --color-surface-page: #F9FAFB;
+  --color-surface-subtle: #F3F4F6;
+  --color-text-primary: #111827;
+  --color-text-secondary: #374151;
+  --color-text-tertiary: #9CA3AF;
+  --color-text-placeholder: #D1D5DB;
+  --color-accent: #6366F1;
+  --color-accent-hover: #4F46E5;
+  --color-accent-light: #EEF2FF;
+  --color-border: #E5E7EB;
+  --color-status-blocked: #DC2626;
+  --font-sans: Inter, ui-sans-serif, system-ui, sans-serif;
+}
+
+html, body {
+  font-family: var(--font-sans);
+  color: var(--color-text-primary);
+  background: var(--color-surface-page);
+}
+
+/* Leave room for the fixed status bar */
+body {
+  padding-bottom: 24px;
+}
+
+body.cw-body-docked {
+  margin-left: 320px;
+}

@@ -1,0 +1,28 @@
+.cm-md-editor {
+  min-height: 60vh;
+}
+
+.cm-bullet-widget {
+  display: inline-block;
+  width: 1.2em;
+  color: #b3aeac;
+  font-weight: 700;
+}
+
+.cm-hr-widget {
+  border: none;
+  border-top: 1px solid #E5E7EB;
+  margin: 1rem 0;
+  width: 100%;
+}
+
+.cm-task-checkbox {
+  margin-right: 0.4em;
+  vertical-align: middle;
+  cursor: pointer;
+  accent-color: #6366F1;
+}
+
+.cm-md-editor .cm-line {
+  padding-top: 0.1em;
+}
